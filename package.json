@@ -6,10 +6,14 @@
   "version": "1.1.0",
   "url": "palletone-demo.vercel.app",
   "website_name": "palletone-app",
+  "engines": {
+    "node": ">=v26.14.0",
+    "npm": ">=11.21.3"
+  },
   "author": {
     "name": "Ubelloch",
     "email": "nhantumbok@gmail.com",
-    "portfolio": "https://codenut-dev.vercel.app",
+    "portfolio": "https://ubelloch.vercel.app",
     "github": "https://github.com/KainNhantumbo",
     "linkedin": "https://www.linkedin.com/in/kain-nhantumbo?locale=en_US",
     "donate": "https://www.buymeacoffee.com/nhantumbokU"
@@ -96,7 +100,7 @@
     "@vitejs/plugin-react-swc": "^4.1.0",
     "autoprefixer": "^10.4.16",
     "electron": "^44.10.0",
-    "electron-builder": "^26.15.3",
+    "electron-builder": "^24.13.3",
     "electron-vite": "^6.0.0",
     "eslint": "^9.36.0",
     "eslint-plugin-react": "^7.37.5",
